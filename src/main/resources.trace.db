@@ -1,0 +1,3 @@
+2025-10-07 08:40:09 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "RESTAURANT" not found (this database is empty); SQL statement:
+select restaurant0_.id as id1_1_, restaurant0_.address as address2_1_, restaurant0_.cuisinetype as cuisinet3_1_, restaurant0_.name as name4_1_, restaurant0_.rating as rating5_1_ from restaurant restaurant0_ [42104-214]
